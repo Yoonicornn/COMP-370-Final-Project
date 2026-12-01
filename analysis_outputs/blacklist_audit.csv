@@ -1,0 +1,6 @@
+period,articles_checked,blacklisted_articles,unparseable_sources,status
+P1,121,0,0,PASS
+P2,125,0,0,PASS
+P3,125,0,0,PASS
+P4,129,0,0,PASS
+Total,500,0,0,PASS
